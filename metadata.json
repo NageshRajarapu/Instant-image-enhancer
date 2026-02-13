@@ -1,0 +1,7 @@
+{
+  "name": "Premium Image Enhancer",
+  "description": "Transform snapshots into professional studio-quality images while preserving backgrounds. High-end enhancement for products and people with intelligent facial and hair logic.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
